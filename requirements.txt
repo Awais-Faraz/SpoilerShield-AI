@@ -1,0 +1,14 @@
+flask>=3.0
+flask-sqlalchemy>=3.1
+flask-login>=0.6
+flask-wtf>=1.2
+nltk>=3.9
+spacy>=3.8
+textblob>=0.18
+scikit-learn>=1.5
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.4
+pytest>=8

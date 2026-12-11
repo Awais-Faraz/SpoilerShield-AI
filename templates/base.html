@@ -1,0 +1,5 @@
+{% from "csrf.html" import t %}<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpoilerShield AI</title><link rel="stylesheet" href="/static/style.css">
+<nav><b>SpoilerShield</b>{% if current_user.is_authenticated %}<a href="/">Dashboard</a><a href="/analyze">Analyze</a><a href="/watchlist">Watchlist</a><a href="/history">History</a><a href="/performance">Models</a>
+<form method="post" action="/logout">{{ t() }}<button>Log out</button></form>{% endif %}</nav>
+<main>{% for m in get_flashed_messages() %}<p class="card">{{ m }}</p>{% endfor %}{% block body %}{% endblock %}</main></html>

@@ -1,0 +1,33 @@
+{
+  "best": "Logistic Regression",
+  "rows": 54,
+  "test_rows": 14,
+  "distribution": {
+    "SAFE": 18,
+    "POTENTIAL_SPOILER": 18,
+    "CONFIRMED_SPOILER": 18
+  },
+  "models": {
+    "Logistic Regression": {
+      "cv_f1": 0.5325396825396826,
+      "accuracy": 0.42857142857142855,
+      "precision": 0.5416666666666666,
+      "recall": 0.4166666666666667,
+      "f1-score": 0.42765567765567764
+    },
+    "Linear SVM": {
+      "cv_f1": 0.4693121693121693,
+      "accuracy": 0.42857142857142855,
+      "precision": 0.5416666666666666,
+      "recall": 0.4166666666666667,
+      "f1-score": 0.42765567765567764
+    },
+    "Random Forest": {
+      "cv_f1": 0.2674074074074074,
+      "accuracy": 0.35714285714285715,
+      "precision": 0.27777777777777773,
+      "recall": 0.3833333333333333,
+      "f1-score": 0.301994301994302
+    }
+  }
+}
